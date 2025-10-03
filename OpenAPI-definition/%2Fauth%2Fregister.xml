@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:resource xmlns:con="http://eviware.com/soapui/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="/auth/register" path="/auth/register" id="475a9c7b-92d4-46be-9343-97d4159f8d0c">
+  <con:settings>
+    <con:setting id="475a9c7b-92d4-46be-9343-97d4159f8d0cfileName">%2Fauth%2Fregister</con:setting>
+  </con:settings>
+  <con:parameters/>
+  <con:method name="register" id="ef09d61a-1367-4972-9301-b1342eaaceb2" method="POST">
+    <con:description>Creates an **unconfirmed** account and returns a JWT where `confirmed=false`.
+The client should prompt the user to confirm their account via the code sent by email.
+
+Register a new user</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>400</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="dab30690-83b5-4d05-b4c2-ad7aedfcc35f" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+</con:resource>

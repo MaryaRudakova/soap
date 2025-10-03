@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:resource xmlns:con="http://eviware.com/soapui/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="/api/locale" path="/api/locale" id="5d2a0da6-8d32-4b5a-8535-4df745394a85">
+  <con:settings>
+    <con:setting id="5d2a0da6-8d32-4b5a-8535-4df745394a85fileName">%2Fapi%2Flocale</con:setting>
+  </con:settings>
+  <con:parameters/>
+  <con:method name="updateUserLocale" id="a4b58c83-519b-4f0e-86df-5076b5acc706" method="PATCH">
+    <con:description>Updates the locale settings for a specific user
+Update user locale</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>400</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>404</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>500</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="4f7f5f6d-80c3-4770-82ba-ce6c5fca8393" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+</con:resource>

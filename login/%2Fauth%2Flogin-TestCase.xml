@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:testCase xmlns:con="http://eviware.com/soapui/config" id="d28d4a3b-bd50-424c-8524-98fbecd4eadd" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="/auth/login TestCase" searchProperties="true">
+  <con:description>TestCase generated for REST Resource [/auth/login] located at [/auth/login]</con:description>
+  <con:settings>
+    <con:setting id="d28d4a3b-bd50-424c-8524-98fbecd4eaddfileName">%2Fauth%2Flogin-TestCase</con:setting>
+  </con:settings>
+  <con:testStep type="restrequest" name="Copy of login" id="f4160405-6891-41fa-9344-d8f824b62145">
+    <con:settings/>
+    <con:config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" service="OpenAPI definition" resourcePath="/auth/login" methodName="login" xsi:type="con:RestRequestStep">
+      <con:restRequest name="Copy of login" id="2a06efed-48fd-4483-bad2-40e8476294ad" mediaType="application/json" postQueryString="false">
+        <con:settings>
+          <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment xmlns:con="http://eviware.com/soapui/config">
+  &lt;con:entry key="Accept" value="*/*"/>
+  &lt;con:entry key="datatype" value="json"/>
+  &lt;con:entry key="contentType" value="application/json"/>
+&lt;/xml-fragment></con:setting>
+        </con:settings>
+        <con:endpoint>https://auth-service.outpoll.io</con:endpoint>
+        <con:request>{
+    "e": "mmazaeva20113+4@gmail.com",
+    "p": "123456Zz!!",
+    "l": "4e3ead889f5b4527a4c35b18d6b26af1",
+    "c": "kgJhA3bxgP5bAlOB1cZv5rWQPvoK22S7hLc8afFcrI1cAC_HkopP6xXnrvtE93T9GpgTE_bggY_H_hRrWJwVqBMfVjN3yoPpTQbq59Z6mMqCJ7wbuD1k8eWko8GhzADO9ti1p_P6CHr-SNzuKGOPj_xxAme_bEAOEYjZnsAVOQHjWaaEraJShr1R1X_6fC5CXfinDQhikYZqSirPls1FNEEaSXLURi8ky2CK2zMlO5diklpsTV7JOVdKD7OOMpuA5crPTR33Dpb3jMp6uLu3NT90Y7EpaJbXDa6WGRkW40MrZRiF5XxKN1qPwYxuqJEzP3-FN_38Gr5czaV-uAbw42ovjnfTDM2FbhQ0xRI5z0fIqBFSF9gfvmcTzWMQGx8Q372ALbrzIFJOecWiyKp4UYWocs0yBEB5pUreFsuay88BE3tO6u8HVEF0AiKBdeBn",
+    "t": "e945664c82314642b8e5102e24af9f59f93e8dbfa7d2e6e72e673aa16847d136",
+    "g": "1758537673",
+    "a": {
+        "l": "MacBook Chrome",
+        "t": "DESKTOP",
+        "i": "77.236.79.6",
+        "c": "RU"
+    }
+}</con:request>
+        <con:originalUri>https://outpoll.io/en/auth/login</con:originalUri>
+        <con:assertion type="Valid HTTP Status Codes" id="74b70f7f-fed5-4b9a-8f49-2d5b137a623a" name="Valid HTTP Status Codes">
+          <con:settings/>
+          <con:configuration>
+            <codes>200</codes>
+          </con:configuration>
+        </con:assertion>
+        <con:credentials>
+          <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+          <con:authType>No Authorization</con:authType>
+        </con:credentials>
+        <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+        <con:jmsPropertyConfig/>
+        <con:parameters/>
+      </con:restRequest>
+    </con:config>
+  </con:testStep>
+  <con:testStep type="restrequest" name="login" id="f01a7b88-4498-41c0-a9a1-273d57f8de74">
+    <con:settings/>
+    <con:config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" service="OpenAPI definition" resourcePath="/auth/login" methodName="login" xsi:type="con:RestRequestStep">
+      <con:restRequest name="login" id="2a06efed-48fd-4483-bad2-40e8476294ad" mediaType="application/json" postQueryString="false">
+        <con:settings>
+          <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment>&lt;con:entry key="Accept" value="*/*" xmlns:con="http://eviware.com/soapui/config"/>&lt;con:entry key="datatype" value="json" xmlns:con="http://eviware.com/soapui/config"/>&lt;con:entry key="contentType" value="application/json" xmlns:con="http://eviware.com/soapui/config"/>&lt;/xml-fragment></con:setting>
+        </con:settings>
+        <con:endpoint>https://auth-service.outpoll.io</con:endpoint>
+        <con:request>{
+    "e": "${#TestSuite#email}",
+    "p": "${#TestSuite#password}",
+    "l": "4e3ead889f5b4527a4c35b18d6b26af1",
+    "c": "kgJhA3bxgP5bAlOB1cZv5rWQPvoK22S7hLc8afFcrI1cAC_HkopP6xXnrvtE93T9GpgTE_bggY_H_hRrWJwVqBMfVjN3yoPpTQbq59Z6mMqCJ7wbuD1k8eWko8GhzADO9ti1p_P6CHr-SNzuKGOPj_xxAme_bEAOEYjZnsAVOQHjWaaEraJShr1R1X_6fC5CXfinDQhikYZqSirPls1FNEEaSXLURi8ky2CK2zMlO5diklpsTV7JOVdKD7OOMpuA5crPTR33Dpb3jMp6uLu3NT90Y7EpaJbXDa6WGRkW40MrZRiF5XxKN1qPwYxuqJEzP3-FN_38Gr5czaV-uAbw42ovjnfTDM2FbhQ0xRI5z0fIqBFSF9gfvmcTzWMQGx8Q372ALbrzIFJOecWiyKp4UYWocs0yBEB5pUreFsuay88BE3tO6u8HVEF0AiKBdeBn",
+    "t": "e945664c82314642b8e5102e24af9f59f93e8dbfa7d2e6e72e673aa16847d136",
+    "g": "1758537673",
+    "a": {
+        "l": "MacBook Chrome",
+        "t": "DESKTOP",
+        "i": "77.236.79.6",
+        "c": "RU"
+    }
+}</con:request>
+        <con:originalUri>https://outpoll.io/en/auth/login</con:originalUri>
+        <con:assertion type="Valid HTTP Status Codes" id="74b70f7f-fed5-4b9a-8f49-2d5b137a623a" name="Valid HTTP Status Codes">
+          <con:settings/>
+          <con:configuration>
+            <codes>200</codes>
+          </con:configuration>
+        </con:assertion>
+        <con:credentials>
+          <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+          <con:authType>No Authorization</con:authType>
+        </con:credentials>
+        <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+        <con:jmsPropertyConfig/>
+        <con:parameters/>
+      </con:restRequest>
+    </con:config>
+  </con:testStep>
+  <con:testStep type="restrequest" name="incorrect login" id="757ef057-f7ba-4645-bc69-e10cd294652b">
+    <con:settings/>
+    <con:config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" service="OpenAPI definition" resourcePath="/auth/login" methodName="login" xsi:type="con:RestRequestStep">
+      <con:restRequest name="incorrect login" id="2a06efed-48fd-4483-bad2-40e8476294ad" mediaType="application/json" postQueryString="false">
+        <con:settings>
+          <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment xmlns:con="http://eviware.com/soapui/config">
+  &lt;con:entry key="Accept" value="*/*"/>
+  &lt;con:entry key="datatype" value="json"/>
+  &lt;con:entry key="contentType" value="application/json"/>
+&lt;/xml-fragment></con:setting>
+        </con:settings>
+        <con:endpoint>https://auth-service.outpoll.io</con:endpoint>
+        <con:request>{
+    "e": "${#TestSuite#email}no",
+    "p": "${#TestSuite#password}",
+    "l": "4e3ead889f5b4527a4c35b18d6b26af1",
+    "c": "kgJhA3bxgP5bAlOB1cZv5rWQPvoK22S7hLc8afFcrI1cAC_HkopP6xXnrvtE93T9GpgTE_bggY_H_hRrWJwVqBMfVjN3yoPpTQbq59Z6mMqCJ7wbuD1k8eWko8GhzADO9ti1p_P6CHr-SNzuKGOPj_xxAme_bEAOEYjZnsAVOQHjWaaEraJShr1R1X_6fC5CXfinDQhikYZqSirPls1FNEEaSXLURi8ky2CK2zMlO5diklpsTV7JOVdKD7OOMpuA5crPTR33Dpb3jMp6uLu3NT90Y7EpaJbXDa6WGRkW40MrZRiF5XxKN1qPwYxuqJEzP3-FN_38Gr5czaV-uAbw42ovjnfTDM2FbhQ0xRI5z0fIqBFSF9gfvmcTzWMQGx8Q372ALbrzIFJOecWiyKp4UYWocs0yBEB5pUreFsuay88BE3tO6u8HVEF0AiKBdeBn",
+    "t": "e945664c82314642b8e5102e24af9f59f93e8dbfa7d2e6e72e673aa16847d136",
+    "g": "1758537673",
+    "a": {
+        "l": "MacBook Chrome",
+        "t": "DESKTOP",
+        "i": "77.236.79.6",
+        "c": "RU"
+    }
+}</con:request>
+        <con:originalUri>https://outpoll.io/en/auth/login</con:originalUri>
+        <con:assertion type="Simple Contains" id="3bd92b38-2298-41a3-9d0c-01423049c4bd" name="Contains">
+          <con:configuration>
+            <token>Invalid credentials</token>
+            <ignoreCase>false</ignoreCase>
+            <useRegEx>false</useRegEx>
+          </con:configuration>
+        </con:assertion>
+        <con:credentials>
+          <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+          <con:authType>No Authorization</con:authType>
+        </con:credentials>
+        <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+        <con:jmsPropertyConfig/>
+        <con:parameters/>
+      </con:restRequest>
+    </con:config>
+  </con:testStep>
+  <con:testStep type="restrequest" name="incorrect Password" id="c3388627-9cf2-47ca-94f4-506111a4e408">
+    <con:settings/>
+    <con:config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" service="OpenAPI definition" resourcePath="/auth/login" methodName="login" xsi:type="con:RestRequestStep">
+      <con:restRequest name="incorrect Password" id="2a06efed-48fd-4483-bad2-40e8476294ad" mediaType="application/json" postQueryString="false">
+        <con:settings>
+          <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment xmlns:con="http://eviware.com/soapui/config">
+  &lt;con:entry key="Accept" value="*/*"/>
+  &lt;con:entry key="datatype" value="json"/>
+  &lt;con:entry key="contentType" value="application/json"/>
+&lt;/xml-fragment></con:setting>
+        </con:settings>
+        <con:endpoint>https://auth-service.outpoll.io</con:endpoint>
+        <con:request>{
+    "e": "${#TestSuite#email}",
+    "p": "${#TestSuite#password}yy",
+    "l": "4e3ead889f5b4527a4c35b18d6b26af1",
+    "c": "kgJhA3bxgP5bAlOB1cZv5rWQPvoK22S7hLc8afFcrI1cAC_HkopP6xXnrvtE93T9GpgTE_bggY_H_hRrWJwVqBMfVjN3yoPpTQbq59Z6mMqCJ7wbuD1k8eWko8GhzADO9ti1p_P6CHr-SNzuKGOPj_xxAme_bEAOEYjZnsAVOQHjWaaEraJShr1R1X_6fC5CXfinDQhikYZqSirPls1FNEEaSXLURi8ky2CK2zMlO5diklpsTV7JOVdKD7OOMpuA5crPTR33Dpb3jMp6uLu3NT90Y7EpaJbXDa6WGRkW40MrZRiF5XxKN1qPwYxuqJEzP3-FN_38Gr5czaV-uAbw42ovjnfTDM2FbhQ0xRI5z0fIqBFSF9gfvmcTzWMQGx8Q372ALbrzIFJOecWiyKp4UYWocs0yBEB5pUreFsuay88BE3tO6u8HVEF0AiKBdeBn",
+    "t": "e945664c82314642b8e5102e24af9f59f93e8dbfa7d2e6e72e673aa16847d136",
+    "g": "1758537673",
+    "a": {
+        "l": "MacBook Chrome",
+        "t": "DESKTOP",
+        "i": "77.236.79.6",
+        "c": "RU"
+    }
+}</con:request>
+        <con:originalUri>https://outpoll.io/en/auth/login</con:originalUri>
+        <con:assertion type="Valid HTTP Status Codes" id="74b70f7f-fed5-4b9a-8f49-2d5b137a623a" name="Valid HTTP Status Codes">
+          <con:settings/>
+          <con:configuration>
+            <codes>401</codes>
+          </con:configuration>
+        </con:assertion>
+        <con:assertion type="Simple Contains" id="3bd92b38-2298-41a3-9d0c-01423049c4bd" name="Contains">
+          <con:configuration>
+            <token>Invalid credentials</token>
+            <ignoreCase>false</ignoreCase>
+            <useRegEx>false</useRegEx>
+          </con:configuration>
+        </con:assertion>
+        <con:credentials>
+          <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+          <con:authType>No Authorization</con:authType>
+        </con:credentials>
+        <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+        <con:jmsPropertyConfig/>
+        <con:parameters/>
+      </con:restRequest>
+    </con:config>
+  </con:testStep>
+  <con:testStep type="restrequest" name="incorrect token" id="3ce71c44-7ba9-46a8-ab1c-3b2a7a21d592">
+    <con:settings/>
+    <con:config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" service="OpenAPI definition" resourcePath="/auth/login" methodName="login" xsi:type="con:RestRequestStep">
+      <con:restRequest name="incorrect token" id="2a06efed-48fd-4483-bad2-40e8476294ad" mediaType="application/json" postQueryString="false">
+        <con:settings>
+          <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment xmlns:con="http://eviware.com/soapui/config">
+  &lt;con:entry key="Accept" value="*/*"/>
+  &lt;con:entry key="datatype" value="json"/>
+  &lt;con:entry key="contentType" value="application/json"/>
+&lt;/xml-fragment></con:setting>
+        </con:settings>
+        <con:endpoint>https://auth-service.outpoll.io</con:endpoint>
+        <con:request>{
+    "e": "${#TestSuite#email}",
+    "p": "${#TestSuite#password}",
+    "l": "4e3ead889f5b4527a4c35b18d6b26af1",
+    "c": "kgJhA3bxgP5bAlOB1cZv5rWQPvoK22S7hLc8afFcrI1cAC_HkopP6xXnrvtE93T9GpgTE_bggY_H_hRrWJwVqBMfVjN3yoPpTQbq59Z6mMqCJ7wbuD1k8eWko8GhzADO9ti1p_P6CHr-SNzuKGOPj_xxAme_bEAOEYjZnsAVOQHjWaaEraJShr1R1X_6fC5CXfinDQhikYZqSirPls1FNEEaSXLURi8ky2CK2zMlO5diklpsTV7JOVdKD7OOMpuA5crPTR33Dpb3jMp6uLu3NT90Y7EpaJbXDa6WGRkW40MrZRiF5XxKN1qPwYxuqJEzP3-FN_38Gr5czaV-uAbw42ovjnfTDM2FbhQ0xRI5z0fIqBFSF9gfvmcTzWMQGx8Q372ALbrzIFJOecWiyKp4UYWocs0yBEB5pUreFsuay88BE3tO6u8HVEF0AiKBdeBn",
+    "t": "",
+    "g": "1758537673",
+    "a": {
+        "l": "MacBook Chrome",
+        "t": "DESKTOP",
+        "i": "77.236.79.6",
+        "c": "RU"
+    }
+}</con:request>
+        <con:originalUri>https://outpoll.io/en/auth/login</con:originalUri>
+        <con:assertion type="Valid HTTP Status Codes" id="74b70f7f-fed5-4b9a-8f49-2d5b137a623a" name="Valid HTTP Status Codes">
+          <con:settings/>
+          <con:configuration>
+            <codes>400</codes>
+          </con:configuration>
+        </con:assertion>
+        <con:assertion type="Simple Contains" id="3bd92b38-2298-41a3-9d0c-01423049c4bd" name="Contains">
+          <con:configuration>
+            <token>geetestPassToken: must not be blank</token>
+            <ignoreCase>false</ignoreCase>
+            <useRegEx>false</useRegEx>
+          </con:configuration>
+        </con:assertion>
+        <con:credentials>
+          <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+          <con:authType>No Authorization</con:authType>
+        </con:credentials>
+        <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+        <con:jmsPropertyConfig/>
+        <con:parameters/>
+      </con:restRequest>
+    </con:config>
+  </con:testStep>
+  <con:properties/>
+  <con:reportParameters/>
+</con:testCase>

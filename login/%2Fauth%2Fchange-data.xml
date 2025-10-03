@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:testCase xmlns:con="http://eviware.com/soapui/config" id="46036c75-c9e9-45cd-8239-1d77e0f78886" failOnError="true" failTestCaseOnErrors="true" keepSession="false" maxResults="0" name="/auth/change data" searchProperties="true" disabled="true">
+  <con:description>TestCase generated for REST Resource [/auth/login] located at [/auth/login]</con:description>
+  <con:settings>
+    <con:setting id="46036c75-c9e9-45cd-8239-1d77e0f78886fileName">%2Fauth%2Fchange-data</con:setting>
+  </con:settings>
+  <con:testStep type="restrequest" name="login" id="4cf2314f-3b4b-4bb2-8a7e-c7a1819f4aa4">
+    <con:settings/>
+    <con:config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" service="OpenAPI definition" resourcePath="/auth/login" methodName="login" xsi:type="con:RestRequestStep">
+      <con:restRequest name="login" id="2a06efed-48fd-4483-bad2-40e8476294ad" mediaType="application/json" postQueryString="false">
+        <con:settings>
+          <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers">&lt;xml-fragment xmlns:con="http://eviware.com/soapui/config">
+  &lt;con:entry key="Accept" value="*/*"/>
+  &lt;con:entry key="datatype" value="json"/>
+  &lt;con:entry key="contentType" value="application/json"/>
+&lt;/xml-fragment></con:setting>
+        </con:settings>
+        <con:endpoint>https://auth-service.outpoll.io</con:endpoint>
+        <con:request>{
+    "e": "${#TestSuite#email}",
+    "p": "${#TestSuite#password}",
+    "l": "4e3ead889f5b4527a4c35b18d6b26af1",
+    "c": "kgJhA3bxgP5bAlOB1cZv5rWQPvoK22S7hLc8afFcrI1cAC_HkopP6xXnrvtE93T9GpgTE_bggY_H_hRrWJwVqBMfVjN3yoPpTQbq59Z6mMqCJ7wbuD1k8eWko8GhzADO9ti1p_P6CHr-SNzuKGOPj_xxAme_bEAOEYjZnsAVOQHjWaaEraJShr1R1X_6fC5CXfinDQhikYZqSirPls1FNEEaSXLURi8ky2CK2zMlO5diklpsTV7JOVdKD7OOMpuA5crPTR33Dpb3jMp6uLu3NT90Y7EpaJbXDa6WGRkW40MrZRiF5XxKN1qPwYxuqJEzP3-FN_38Gr5czaV-uAbw42ovjnfTDM2FbhQ0xRI5z0fIqBFSF9gfvmcTzWMQGx8Q372ALbrzIFJOecWiyKp4UYWocs0yBEB5pUreFsuay88BE3tO6u8HVEF0AiKBdeBn",
+    "t": "e945664c82314642b8e5102e24af9f59f93e8dbfa7d2e6e72e673aa16847d136",
+    "g": "1758537673",
+    "a": {
+        "l": "MacBook Chrome",
+        "t": "DESKTOP",
+        "i": "77.236.79.6",
+        "c": "RU"
+    }
+}</con:request>
+        <con:originalUri>https://outpoll.io/en/auth/login</con:originalUri>
+        <con:assertion type="Valid HTTP Status Codes" id="74b70f7f-fed5-4b9a-8f49-2d5b137a623a" name="Valid HTTP Status Codes">
+          <con:settings/>
+          <con:configuration>
+            <codes>200</codes>
+          </con:configuration>
+        </con:assertion>
+        <con:credentials>
+          <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+          <con:authType>No Authorization</con:authType>
+        </con:credentials>
+        <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+        <con:jmsPropertyConfig/>
+        <con:parameters/>
+      </con:restRequest>
+    </con:config>
+  </con:testStep>
+  <con:testStep type="transfer" name="Copy of Transfer token" id="2911d2a3-3909-4b16-bc84-068cbca95491">
+    <con:settings/>
+    <con:config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="con:PropertyTransfersStep">
+      <con:transfers setNullOnMissingSource="true" transferTextContent="true" failOnError="true" ignoreEmpty="false" transferToAll="false" entitize="false" transferChildNodes="false">
+        <con:name>token</con:name>
+        <con:sourceType>Response</con:sourceType>
+        <con:sourceStep>login</con:sourceStep>
+        <con:sourcePath>t</con:sourcePath>
+        <con:targetType>token</con:targetType>
+        <con:targetStep>#TestSuite#</con:targetStep>
+        <con:type>JSONPATH</con:type>
+        <con:upgraded>true</con:upgraded>
+      </con:transfers>
+    </con:config>
+  </con:testStep>
+  <con:testStep type="restrequest" name="change nickname" id="a5a03a23-1cdf-4463-90e4-a618a2ee25af">
+    <con:settings/>
+    <con:config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" service="OpenAPI definition" resourcePath="/api/user/nickname" methodName="changeNickname" xsi:type="con:RestRequestStep">
+      <con:restRequest name="change nickname" id="2a06efed-48fd-4483-bad2-40e8476294ad" mediaType="application/json" postQueryString="false">
+        <con:settings>
+          <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers"><![CDATA[<xml-fragment xmlns:con="http://eviware.com/soapui/config">
+  <con:entry key="Authorization" value="Bearer ${#TestSuite#token}"/>
+  <con:entry key="Accept" value="*/*"/>
+  <con:entry key="datatype" value="json"/>
+  <con:entry key="contentType" value="application/json"/>
+</xml-fragment>]]></con:setting>
+        </con:settings>
+        <con:endpoint>https://auth-service.outpoll.io</con:endpoint>
+        <con:request>{"n":"${=(('a'..'z')+('A'..'Z')).join('').toList().shuffled().join('')[0..new Random().nextInt(30)+2]}"}</con:request>
+        <con:originalUri>https://outpoll.io/en/auth/login</con:originalUri>
+        <con:assertion type="Valid HTTP Status Codes" id="74b70f7f-fed5-4b9a-8f49-2d5b137a623a" name="Valid HTTP Status Codes">
+          <con:settings/>
+          <con:configuration>
+            <codes>200</codes>
+          </con:configuration>
+        </con:assertion>
+        <con:credentials>
+          <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+          <con:authType>No Authorization</con:authType>
+        </con:credentials>
+        <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+        <con:jmsPropertyConfig/>
+        <con:parameters/>
+      </con:restRequest>
+    </con:config>
+  </con:testStep>
+  <con:testStep type="restrequest" name="change lenguage" id="e026175a-5ff1-4a81-a751-1de7aca9fcb2" disabled="true">
+    <con:settings/>
+    <con:config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" service="OpenAPI definition" resourcePath="/api/locale" methodName="updateUserLocale" xsi:type="con:RestRequestStep">
+      <con:restRequest name="change lenguage" id="2a06efed-48fd-4483-bad2-40e8476294ad" mediaType="application/json" postQueryString="false">
+        <con:settings>
+          <con:setting id="com.eviware.soapui.impl.wsdl.WsdlRequest@request-headers"><![CDATA[<xml-fragment xmlns:con="http://eviware.com/soapui/config">
+  <con:entry key="Authorization" value="Bearer ${#TestSuite#token}"/>
+  <con:entry key="Accept" value="*/*"/>
+  <con:entry key="datatype" value="json"/>
+  <con:entry key="contentType" value="application/json"/>
+</xml-fragment>]]></con:setting>
+        </con:settings>
+        <con:endpoint>https://auth-service.outpoll.io</con:endpoint>
+        <con:request>{"l":"RU"}</con:request>
+        <con:originalUri>https://outpoll.io/en/auth/login</con:originalUri>
+        <con:assertion type="Valid HTTP Status Codes" id="74b70f7f-fed5-4b9a-8f49-2d5b137a623a" name="Valid HTTP Status Codes">
+          <con:settings/>
+          <con:configuration>
+            <codes>200</codes>
+          </con:configuration>
+        </con:assertion>
+        <con:credentials>
+          <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+          <con:authType>No Authorization</con:authType>
+        </con:credentials>
+        <con:jmsConfig JMSDeliveryMode="PERSISTENT"/>
+        <con:jmsPropertyConfig/>
+        <con:parameters/>
+      </con:restRequest>
+    </con:config>
+  </con:testStep>
+  <con:properties/>
+  <con:reportParameters/>
+</con:testCase>

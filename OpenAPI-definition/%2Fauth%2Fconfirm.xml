@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:resource xmlns:con="http://eviware.com/soapui/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="/auth/confirm" path="/auth/confirm" id="ef96f1e1-728a-4c88-830f-e5bcc61fd96b">
+  <con:settings>
+    <con:setting id="ef96f1e1-728a-4c88-830f-e5bcc61fd96bfileName">%2Fauth%2Fconfirm</con:setting>
+  </con:settings>
+  <con:parameters/>
+  <con:method name="confirm" id="0840d92d-eae5-43be-aa15-ba9b3b7c0764" method="POST">
+    <con:description>Verifies the confirmation code and returns a new JWT with `confirmed=true`
+and user's roles.
+
+Confirm account</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>400</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>404</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="2b98b6bd-69d9-487c-aa01-9991b93f2add" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+</con:resource>

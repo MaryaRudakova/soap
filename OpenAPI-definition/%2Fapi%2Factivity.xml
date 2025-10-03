@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:resource xmlns:con="http://eviware.com/soapui/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="/api/activity" path="/api/activity" id="a66e6892-a931-4ce3-93d9-7cce76b4de92">
+  <con:settings>
+    <con:setting id="a66e6892-a931-4ce3-93d9-7cce76b4de92fileName">%2Fapi%2Factivity</con:setting>
+  </con:settings>
+  <con:parameters/>
+  <con:method name="list" id="1851581d-073f-4ca7-b1b0-aee2e31b5e5f" method="GET">
+    <con:description>Returns all activities for the authenticated user, ordered by lastSeenAt desc
+List of user activities</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>404</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>500</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="fbebcea3-ea07-4eb8-8349-82a1851c31b1" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+  <con:method name="update" id="ff00275f-5155-4ae1-9066-0286a81cafea" method="PUT">
+    <con:description>Updates a specific user activity for the authenticated user
+Update user activity</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>400</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>404</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>500</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="40f76600-2fdd-4618-9447-62605c20b252" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+</con:resource>

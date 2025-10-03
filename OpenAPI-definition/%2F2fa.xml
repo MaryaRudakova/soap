@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:resource xmlns:con="http://eviware.com/soapui/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="/2fa" path="/2fa" id="efb33f16-e52c-42c2-9d94-75b338886f64">
+  <con:settings>
+    <con:setting id="efb33f16-e52c-42c2-9d94-75b338886f64fileName">%2F2fa</con:setting>
+  </con:settings>
+  <con:parameters/>
+  <con:method name="disable" id="afc90a37-d2c2-4596-9a4d-919da46f119e" method="DELETE">
+    <con:description>Completely disables 2FA and removes the user’s secret.
+
+Disable 2FA</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>204</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>401</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>403</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="f2aba770-847b-40be-b080-f70884b6c7a7" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+</con:resource>

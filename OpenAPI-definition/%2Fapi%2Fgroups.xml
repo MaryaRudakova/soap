@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:resource xmlns:con="http://eviware.com/soapui/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="/api/groups" path="/api/groups" id="03032e3e-9666-46a8-8d5e-2c432ed1be50">
+  <con:settings>
+    <con:setting id="03032e3e-9666-46a8-8d5e-2c432ed1be50fileName">%2Fapi%2Fgroups</con:setting>
+  </con:settings>
+  <con:parameters/>
+  <con:method name="getAllGroupSettings" id="2436f0f3-2110-4325-94dc-75bed4be089a" method="GET">
+    <con:description>
+</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="fa21cbaf-843a-4177-b29b-34a4e45e1b3e" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+  <con:method name="saveGroupSettings" id="c7706d5c-464e-4f8b-b796-eff723b98f13" method="POST">
+    <con:description>
+</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="d481f9c6-46c6-4472-8733-27c76fb1ee73" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+</con:resource>

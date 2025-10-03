@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:resource xmlns:con="http://eviware.com/soapui/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="/api/locale/values" path="/api/locale/values" id="5d653c22-6c87-4a4a-a9a3-2691e8057fb0">
+  <con:settings>
+    <con:setting id="5d653c22-6c87-4a4a-a9a3-2691e8057fb0fileName">%2Fapi%2Flocale%2Fvalues</con:setting>
+  </con:settings>
+  <con:parameters/>
+  <con:method name="getAvailableLocaleValues" id="ab4d9115-eaa3-4b16-a6bd-96269a4639f0" method="GET">
+    <con:description>Returns all supported locale values that can be used by the system
+Get available locale values</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>500</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="f7b94dca-49d9-49c9-9e3f-82fd5454054e" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+</con:resource>

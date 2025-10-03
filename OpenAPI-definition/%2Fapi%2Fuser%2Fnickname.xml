@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:resource xmlns:con="http://eviware.com/soapui/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="/api/user/nickname" path="/api/user/nickname" id="f067b1d5-e0b2-4fe1-888b-1e9c8615cd05">
+  <con:settings>
+    <con:setting id="f067b1d5-e0b2-4fe1-888b-1e9c8615cd05fileName">%2Fapi%2Fuser%2Fnickname</con:setting>
+  </con:settings>
+  <con:parameters/>
+  <con:method name="changeNickname" id="e75471b9-54d0-4356-ad92-410852153524" method="PATCH">
+    <con:description>Allows the authenticated user to update their nickname
+Change user nickname</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>400</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>401</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>500</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="REQUEST">
+      <con:mediaType>application/json</con:mediaType>
+      <con:params/>
+    </con:representation>
+    <con:representation type="FAULT">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>400</con:status>
+      <con:params/>
+      <con:element xmlns:log="https://outpoll.io/en/auth/login">log:Fault</con:element>
+    </con:representation>
+    <con:request name="Request 1" id="4b6bf8ca-74d2-437c-8f17-7a9c5e0ae362" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+</con:resource>

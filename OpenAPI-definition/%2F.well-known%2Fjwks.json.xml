@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:resource xmlns:con="http://eviware.com/soapui/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="/.well-known/jwks.json" path="/.well-known/jwks.json" id="b8ee95e7-9c8c-4d32-bf5c-29800c1f2d86">
+  <con:settings>
+    <con:setting id="b8ee95e7-9c8c-4d32-bf5c-29800c1f2d86fileName">%2F.well-known%2Fjwks.json</con:setting>
+  </con:settings>
+  <con:parameters/>
+  <con:method name="getJwks" id="a9c641c2-92c5-4c38-9ce7-0eb480873606" method="GET">
+    <con:description>
+</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="5a1cc281-b0ff-4166-adb2-ec1abf6451dc" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+</con:resource>

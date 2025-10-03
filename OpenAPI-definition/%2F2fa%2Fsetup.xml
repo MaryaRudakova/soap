@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:resource xmlns:con="http://eviware.com/soapui/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="/2fa/setup" path="/2fa/setup" id="026420ea-e05c-4964-858a-a1ef8ec8dd98">
+  <con:settings>
+    <con:setting id="026420ea-e05c-4964-858a-a1ef8ec8dd98fileName">%2F2fa%2Fsetup</con:setting>
+  </con:settings>
+  <con:parameters/>
+  <con:method name="start" id="7e5cead4-5bd6-408f-b970-dd4f83c0ce96" method="POST">
+    <con:description>Generates a secret for Google Authenticator and returns an otpauth:// URI.
+The frontend should encode this URI into a QR code and display it to the user.
+Until the code is verified, 2FA is not considered enabled for the account.
+
+Start 2FA enrollment</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>401</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>403</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="5a7e5678-8b2a-4a99-addd-6a821df02e15" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+</con:resource>

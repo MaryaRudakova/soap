@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:resource xmlns:con="http://eviware.com/soapui/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="/2fa/verify" path="/2fa/verify" id="f43c0a56-1486-409e-abfb-8bc747484782">
+  <con:settings>
+    <con:setting id="f43c0a56-1486-409e-abfb-8bc747484782fileName">%2F2fa%2Fverify</con:setting>
+  </con:settings>
+  <con:parameters/>
+  <con:method name="verify" id="56efa318-6f1a-4cd6-83c7-7589f4114236" method="POST">
+    <con:description>Validates the one-time code from the authenticator app (e.g., Google Authenticator).
+If the code is valid, 2FA will be enabled for the user account.
+
+Verify and enable 2FA</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>400</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>401</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="037ca98d-43bd-4c30-8927-913df713d783" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+</con:resource>

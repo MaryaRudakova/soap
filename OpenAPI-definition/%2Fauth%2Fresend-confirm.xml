@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:resource xmlns:con="http://eviware.com/soapui/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="/auth/resend-confirm" path="/auth/resend-confirm" id="1452f523-99c6-47ea-91b6-48eba0e62ab2">
+  <con:settings>
+    <con:setting id="1452f523-99c6-47ea-91b6-48eba0e62ab2fileName">%2Fauth%2Fresend-confirm</con:setting>
+  </con:settings>
+  <con:parameters/>
+  <con:method name="resendConfirm" id="16951b5a-03a3-4947-8562-461421bede32" method="POST">
+    <con:description>Triggers re-sending a confirmation email to the specified address.
+If a resend was requested too recently (rate-limited via cache), the endpoint returns 400
+with a message like "Email already sent, please wait 1 minute".
+
+Resend confirmation code</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>400</con:status>
+      <con:params/>
+    </con:representation>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>404</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="2accaaae-c417-41ec-b641-338f60401d4c" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+      <con:parameterOrder/>
+    </con:request>
+  </con:method>
+</con:resource>

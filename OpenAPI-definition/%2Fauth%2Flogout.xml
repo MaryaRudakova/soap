@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:resource xmlns:con="http://eviware.com/soapui/config" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="/auth/logout" path="/auth/logout" id="54bb6ee9-b3c5-490c-bd80-e872115b5a7e">
+  <con:settings>
+    <con:setting id="54bb6ee9-b3c5-490c-bd80-e872115b5a7efileName">%2Fauth%2Flogout</con:setting>
+  </con:settings>
+  <con:parameters/>
+  <con:method name="logout" id="8e57c347-5937-4da6-8923-f28b9d5c8be4" method="DELETE">
+    <con:description>
+</con:description>
+    <con:settings/>
+    <con:parameters/>
+    <con:representation type="RESPONSE">
+      <con:mediaType>application/json</con:mediaType>
+      <con:status>200</con:status>
+      <con:params/>
+    </con:representation>
+    <con:request name="Request 1" id="e1d8bdb1-8cdb-433b-bf3a-68f0dce67ae2" mediaType="application/json">
+      <con:settings/>
+      <con:endpoint>https://outpoll.io</con:endpoint>
+      <con:credentials>
+        <con:selectedAuthProfile>No Authorization</con:selectedAuthProfile>
+        <con:authType>No Authorization</con:authType>
+      </con:credentials>
+      <con:parameters/>
+    </con:request>
+  </con:method>
+</con:resource>

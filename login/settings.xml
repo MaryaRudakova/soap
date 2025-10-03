@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:testSuite xmlns:con="http://eviware.com/soapui/config" id="29af2011-0c08-473e-a8f5-adfbc4a3dd5c" name="login">
+  <con:description>TestSuite generated for REST Service [OpenAPI definition]</con:description>
+  <con:settings>
+    <con:setting id="29af2011-0c08-473e-a8f5-adfbc4a3dd5cfileName">login</con:setting>
+  </con:settings>
+  <con:runType>SEQUENTIAL</con:runType>
+  <con:properties>
+    <con:property>
+      <con:name>email</con:name>
+      <con:value>mmazaeva20113+4@gmail.com</con:value>
+    </con:property>
+    <con:property>
+      <con:name>password</con:name>
+      <con:value>123456Zz!!</con:value>
+    </con:property>
+    <con:property>
+      <con:name>token</con:name>
+      <con:value>eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJjYTY0ZDUzNy0xMGNjLTQ2NmMtODJhMi01MjRjNTc4ZDBhYmUiLCJibG9ja2VkIjpmYWxzZSwicm9sZXMiOlsiTkVXIl0sImlzcyI6ImF1dGgtc2VydmljZSIsImV4cCI6MTc1OTU3MTY1NCwiY29uZmlybWVkIjp0cnVlLCJhaWQiOiI4NDlmODFhYy02YTUyLTQ4NTYtYjQ5MS1iZDY5M2E2OTllMmMifQ.smWTwWxmoP-SPdXcH90aU0QbezJizbbjKRep3_nxCeA</con:value>
+    </con:property>
+    <con:property>
+      <con:name>code</con:name>
+      <con:value>LVNUXHSZ8X8QNONBJZ60</con:value>
+    </con:property>
+  </con:properties>
+  <con:reportParameters/>
+</con:testSuite>
